@@ -1,0 +1,34 @@
+# MARKET RESEARCH, GO-TO-MARKET (GTM) AND REVENUE MODELS
+
+## 1. Market Size Estimation (TAM, SAM, SOM)
+To justify investment viability, startups must compute three market dimensions:
+- **TAM (Total Addressable Market)**: The total market demand for a product or service globally (e.g., "The entire global CRM software market, estimated at $80B").
+- **SAM (Serviceable Addressable Market)**: The portion of the TAM targeted by your specific product and within your geographical reach (e.g., "The CRM software market for mid-market retail companies in North America and India, estimated at $12B").
+- **SOM (Serviceable Obtainable Market)**: The share of SAM that your startup can realistically capture within 3-5 years (e.g., "Our target share, aiming for 5% of mid-market retail CRM software in India, estimated at $150M").
+
+## 2. Customer Persona Development
+Identify the target buyer profiles:
+- **B2B Buyers**: Document the decision-maker (e.g., CTO, VP Sales) vs. end-user. Include pain points, budgets, decision timelines, and integration needs.
+- **B2C Buyers**: Document age group, income levels, spending habits, core motivations, tech savviness, and preferred communication channels (Instagram, WhatsApp, TikTok).
+
+## 3. Go-To-Market (GTM) Strategies & Channels
+A GTM strategy outlines how a startup will reach its target audience and achieve a sustainable competitive advantage.
+- **Inbound Marketing (SaaS/B2B)**: High-quality content, Search Engine Optimization (SEO), newsletters, and developer relations (DevRel) to attract organic traffic.
+- **Outbound Sales (Enterprise B2B)**: Cold emailing, LinkedIn prospecting, account-based marketing (ABM), webinars, and attending industry conferences.
+- **Performance Marketing (B2C/E-commerce)**: Paid ads (Google, Meta, TikTok), influencer collaborations, and retargeting campaigns.
+- **Product-Led Growth (PLG)**: Standard freemium models, self-serve onboarding, viral loop mechanics (e.g., "Invite a friend and get free credits") where the product itself drives adoption.
+- **Partnership / Channel Sales**: Partnering with agency networks, system integrators, or value-added resellers (VARs) who resell your software to their clients.
+
+## 4. Popular Revenue Models
+- **SaaS Subscription**: Charging recurring monthly/annual fees (e.g., Basic, Pro, Enterprise tiers).
+- **Transactional / Commission**: Taking a percentage slice of each transaction processed (e.g., Stripe, Airbnb, food delivery apps).
+- **Ad-Based / Freemium**: Providing a free core product and charging advertisers for placement or users for ad-free premium access (e.g., Spotify, Duolingo).
+- **Direct-to-Consumer (D2C) / E-commerce**: Selling physical goods directly through an online storefront.
+- **Usage-Based / Pay-As-You-Go**: Billing based on consumption (e.g., cloud computing APIs, serverless infrastructure, SMS APIs like Twilio).
+
+## 5. Competitor Analysis Framework
+To evaluate competitors, use a Matrix mapping:
+- **Direct Competitors**: Solve the exact same problem for the exact same audience.
+- **Indirect Competitors**: Solve the same problem using a different method, or target a different audience.
+- **Feature Gap Analysis**: Map out your unique value propositions (UVPs) like ease of use, pricing advantage, proprietary tech, or localized support.
+- **Defensibility (Moat)**: Build structural advantages such as network effects, switching costs, proprietary data, or speed of execution.

@@ -1,0 +1,39 @@
+# INVESTOR NETWORKS, ACCELERATORS, INCUBATORS AND VC FIRMS
+
+## 1. Top Incubators & Accelerators
+These programs provide mentorship, initial seed capital, workspace, and connection to a network of investors.
+
+### A. Global Accelerators (Highly Competitive)
+- **Y Combinator (YC)**: Based in Silicon Valley, invests $500K ($125K for 7% and $375K uncapped SAFE with MFN clause) twice a year. Unmatched global network.
+- **Techstars**: Global network offering $120K in exchange for 6-9% equity. Strong mentor-driven approach.
+- **500 Global (formerly 500 Startups)**: Seed accelerator providing funding, growth support, and network.
+
+### B. Top Indian Accelerators & Incubators
+- **Sequoia Surge**: Rapid scale-up program for early-stage startups in India and Southeast Asia. Provides up to $1M - $2M seed capital and mentorship.
+- **CIIE.CO (IIM Ahmedabad)**: Premium incubator focusing on tech, deep-tech, cleantech, and social ventures.
+- **SINE (IIT Bombay)**: Society for Innovation and Entrepreneurship, premium incubator for technology startups.
+- **T-Hub (Hyderabad)**: Largest startup incubator in India, focusing on corporate partnerships, scaling, and government collaborations.
+- **Antler India**: Cohort-based program providing pre-seed funding (up to $150K) and co-founder matching.
+
+## 2. Top Angel Investor Networks
+Angel networks allow individual high-net-worth investors to pool capital and co-invest in early-stage deals.
+- **Indian Angel Network (IAN)**: One of the largest angel investor networks globally, investing across diverse sectors from Tech, Biotech, to Clean Energy. Deals range from $250K to $1M.
+- **Mumbai Angels**: Active early-stage investment platform with a strong network of angel investors across India.
+- **Lead Angels**: Mentorship and seed-stage funding platform focusing on tech startups.
+- **AngelList India**: Allows lead investors to create syndicates, letting smaller angel investors co-invest in promising deals.
+- **Let'sVenture**: Online curation platform that enables startups to create profiles, pitch to angels, and close funding syndicates.
+
+## 3. Venture Capital (VC) Firms (Sorted by Stage & Sector)
+
+### A. Early-Stage VCs (Seed to Series A)
+- **Blume Ventures**: Leading Indian early-stage fund investing in tech-led startups (SaaS, deep tech, consumer internet).
+- **India Quotient**: Early-stage VC focusing on unique Indian models, social networking, and fintech.
+- **WaterBridge Ventures**: Seed and early-stage fund backing bold tech founders.
+- **Kalaari Capital**: Technology-focused early-stage VC known for backing e-commerce, SaaS, and digital media.
+
+### B. Growth-Stage VCs (Series A & B onwards)
+- **Peak XV Partners (formerly Sequoia India & SEA)**: Largest VC in the region. Covers sectors like SaaS, Fintech, Consumer, Deep Tech.
+- **Accel India**: Famous for backing Flipkart, Freshworks, and Swiggy. Strong emphasis on B2B, SaaS, and consumer marketplace.
+- **Elevation Capital (formerly SAIF Partners)**: Premium early/growth fund backing Paytm, Meesho, and Swiggy.
+- **Lightspeed India**: Actively invests in enterprise SaaS, consumer tech, and financial services.
+- **Matrix Partners India**: Focuses on consumer tech, fintech, SaaS, and enterprise business.

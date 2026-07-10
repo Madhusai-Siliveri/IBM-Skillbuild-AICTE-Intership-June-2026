@@ -1,0 +1,41 @@
+# GOVERNMENT SCHEMES & POLICY DOCUMENTS FOR STARTUPS
+
+## 1. Startup India Seed Fund Scheme (SISFS)
+- **Objective**: Financial assistance to startups for proof of concept, prototype development, product trials, market entry, and commercialization.
+- **Eligibility**:
+  - Must be recognized by DPIIT, incorporated not more than 2 years ago.
+  - Must have a business idea to develop a product or service with market fit, viable commercialization, and scope of scaling.
+  - Startup should be using technology in its core product or service, or business model, or distribution methodology, or methodology to solve the problem being targeted.
+- **Funding Support**:
+  - Up to INR 20 Lakhs (approx. USD 24,000) as grant for validation of Proof of Concept, prototype development, or product trials.
+  - Up to INR 50 Lakhs (approx. USD 60,000) investment through convertible debentures or debt/debt-linked instruments for market entry, commercialization, or scaling up.
+
+## 2. Income Tax Exemption under Section 80-IAC (3-Year Tax Holiday)
+- **Objective**: Assist startups with working capital requirements in their early stages.
+- **Eligibility**:
+  - Must be a DPIIT-recognized Private Limited Company or Limited Liability Partnership (LLP).
+  - Incorporated after April 1, 2016, but before April 1, 2025 (periodically extended).
+  - Annual turnover must not exceed INR 100 Crores in any of the financial years.
+  - Working towards innovation, development or improvement of products or processes or services, or a scalable business model with a high potential of employment generation or wealth creation.
+- **Benefit**: Exemption from paying income tax for 3 consecutive financial years out of the first 10 years since incorporation.
+
+## 3. Credit Guarantee Scheme for Startups (CGSS)
+- **Objective**: Provide credit guarantees to collateral-free loans extended to DPIIT-recognized startups by Scheduled Commercial Banks, Non-Banking Financial Companies (NBFCs), and SIDBI.
+- **Benefit**:
+  - Helps startups access debt funding without needing personal collateral or third-party guarantees.
+  - Guarantee cover is up to 80% of the credit facility (up to INR 5 Crores per startup).
+
+## 4. SIDBI Fund of Funds for Startups (FFS)
+- **Objective**: Address the capital needs of startups by investing in Venture Capital funds (Alternative Investment Funds - AIFs), which in turn invest directly into startups.
+- **Process**: Startups do not apply to SIDBI directly; instead, they pitch to SEBI-registered AIFs (Venture Capital funds) that have received capital from the FFS. Over INR 10,000 Crores committed to fund managers to support startups across early and growth stages.
+
+## 5. Startup India Intellectual Property Protection (SIPP)
+- **Objective**: Protect and facilitate Intellectual Property Rights (IPR) filing for startups.
+- **Benefits**:
+  - Fast-track patent applications.
+  - Panels of facilitators (patent and trademark agents) whose professional fees are borne entirely by the Government (startups only pay statutory filing fees).
+  - 80% rebate in patent filing fees and 50% rebate in trademark filing fees.
+
+## 6. Mudra Yojana & Stand-Up India
+- **Objective**: Promote entrepreneurship among women and SC/ST communities.
+- **Stand-Up India**: Collateral-free bank loans between INR 10 Lakhs and INR 1 Crore for setting up a greenfield enterprise. Must have at least 51% shareholding held by SC/ST or woman entrepreneur.

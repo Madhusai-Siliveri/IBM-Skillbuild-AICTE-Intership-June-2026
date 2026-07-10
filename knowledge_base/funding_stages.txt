@@ -1,0 +1,39 @@
+# STARTUP FUNDING STAGES & STRATEGIES
+
+## 1. Bootstrapping (Self-Funding)
+- **Overview**: Building a company from scratch using personal savings and early customer revenue, without external venture capital.
+- **When to Use**: Ideation phase, initial MVP development, low-capital SaaS ideas.
+- **Pros**: 100% equity retention, complete control over business direction, focus on profitability.
+- **Cons**: Limited growth speed, personal financial risk, lack of external network/mentorship.
+
+## 2. Pre-Seed & Seed Funding
+- **Overview**: Early-stage capital to validate the business idea, build the core team, launch the MVP, and find initial product-market fit (PMF).
+- **Sources**: Founders, friends & family, angel investors, incubators, early-stage accelerators (e.g., Techstars, Y Combinator).
+- **Typical Amounts**: $50K - $1M.
+- **Equity Dilution**: 10% - 20%.
+- **Key Metrics Needed**: Clear problem-solution fit, basic prototype or MVP, early user validation, strong founder-market fit.
+
+## 3. Series A Funding
+- **Overview**: Scaling the business post-product-market fit. Capital is used to optimize the product, hire key leadership, and scale customer acquisition.
+- **Sources**: Traditional Venture Capital (VC) firms (e.g., Accel, Peak XV, Elevation Capital, Lightspeed).
+- **Typical Amounts**: $2M - $15M.
+- **Equity Dilution**: 15% - 25%.
+- **Key Metrics Needed**: Strong unit economics (LTV/CAC > 3), consistent Month-over-Month (MoM) revenue growth (typically $100K+ monthly recurring revenue for SaaS), scalable customer acquisition channels.
+
+## 4. Series B & C (Growth Stages)
+- **Overview**: Accelerating growth, expanding market share, scaling operations, international expansion, or executing acquisitions.
+- **Sources**: Large institutional VCs, private equity firms, sovereign wealth funds.
+- **Typical Amounts**: $15M - $100M+.
+- **Key Metrics Needed**: High market share, solid path to profitability, massive scale, enterprise customer pipelines.
+
+## 5. Venture Debt
+- **Overview**: Debt financing for VC-backed startups to extend their cash runway between equity rounds without diluting equity.
+- **When to Use**: Startups with regular revenue streams and institutional VC backing.
+- **Pros**: Non-dilutive, fast to close.
+- **Cons**: Must be repaid with interest, requires steady cash flows.
+
+## 6. How to Prepare for Investor Pitches
+- **Key Deliverables**:
+  1. **Pitch Deck**: 10-15 slides covering Problem, Solution, Market Size (TAM/SAM/SOM), Product, Traction, Business Model, Go-To-Market, Competition, Team, and Financial Ask.
+  2. **Financial Model**: 3-5 year projections detailing hiring plans, revenue growth, customer acquisition costs, and cash burn rate.
+  3. **Data Room**: Incorporate certificates, major contracts, IP registry, prior cap table, and user metrics.

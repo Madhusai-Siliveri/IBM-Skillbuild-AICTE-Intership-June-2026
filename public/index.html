@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startup Blueprint Generator Agent | RAG & IBM Granite</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- BACKGROUND NEBULA GLOWS -->
+  <div class="glow-orb glow-1"></div>
+  <div class="glow-orb glow-2"></div>
+  <div class="glow-orb glow-3"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <i class="fa-solid fa-wand-magic-sparkles logo-icon"></i>
+      <div class="logo-text">
+        <h1>LAUNCHPAD</h1>
+        <span>Startup Blueprint Generator Agent</span>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="connection-status" id="connectionStatus">
+        <span class="status-dot"></span>
+        <span class="status-text">Demo Mode (RAG Enabled)</span>
+      </div>
+      <button class="btn btn-secondary" id="openConfigBtn">
+        <i class="fa-solid fa-gears"></i> IBM Watsonx Settings
+      </button>
+      <button class="btn btn-secondary" id="openKbBtn">
+        <i class="fa-solid fa-database"></i> Knowledge Base
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="app-layout">
+    
+    <!-- LEFT SIDEBAR: INPUT PANEL -->
+    <section class="control-panel glass">
+      <div class="panel-header">
+        <i class="fa-solid fa-lightbulb icon-blue"></i>
+        <h2>Describe Your Venture</h2>
+      </div>
+      <form id="generatorForm">
+        <div class="form-group">
+          <label for="startupIdea">Startup Idea</label>
+          <textarea id="startupIdea" rows="5" placeholder="e.g., An eco-friendly D2C packaging brand that uses agricultural waste like sugarcane bagasse to create bio-degradable, water-resistant food containers for restaurants..." required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="industry">Industry Vertical</label>
+            <select id="industry" required>
+              <option value="SaaS & Software">SaaS & Software</option>
+              <option value="E-commerce & D2C" selected>E-commerce & D2C</option>
+              <option value="Fintech & Payments">Fintech & Payments</option>
+              <option value="Healthcare & Medtech">Healthcare & Medtech</option>
+              <option value="CleanTech & Sustainability">CleanTech & Sustainability</option>
+              <option value="Agritech & Farming">Agritech & Farming</option>
+              <option value="AI & Robotics">AI & Robotics</option>
+              <option value="Edtech & E-Learning">Edtech & E-Learning</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="budget">Seed Budget ($)</label>
+            <input type="number" id="budget" value="25000" min="1000" step="1000" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="generateBtn">
+          <span>Generate Blueprint</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </form>
+
+      <!-- PRESETS SECTION -->
+      <div class="presets-container">
+        <h3>Quick Presets</h3>
+        <div class="preset-chips">
+          <button class="preset-chip" data-idea="A micro-SaaS platform providing AI-driven real estate valuation and automated tax compliance for mid-market brokers in India." data-industry="SaaS & Software" data-budget="15000">
+            <i class="fa-solid fa-code"></i> AI Real Estate SaaS
+          </button>
+          <button class="preset-chip" data-idea="A peer-to-peer micro-lending app providing collateral-free credit to agricultural farmers based on crop satellite imagery analytics." data-industry="Fintech & Payments" data-budget="50000">
+            <i class="fa-solid fa-seedling"></i> Agritech P2P Lending
+          </button>
+          <button class="preset-chip" data-idea="A D2C brand selling custom-fit, high-performance running shoes crafted entirely from recycled ocean plastics with biodegradable cushioning." data-industry="E-commerce & D2C" data-budget="30000">
+            <i class="fa-solid fa-shoe-prints"></i> D2C Ocean Shoes
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT CONTAINER: OUTPUT VIEW -->
+    <section class="output-panel">
+      
+      <!-- IDLE / WELCOME STATE -->
+      <div class="empty-state glass active" id="idleState">
+        <div class="empty-icon-glow">
+          <i class="fa-solid fa-rocket animate-float"></i>
+        </div>
+        <h2>Ignite Your Idea</h2>
+        <p>Input your startup idea, select the industry vertical, and define your initial budget. Our RAG-powered agent will cross-reference policy guidelines, funding records, and startup templates to assemble your business blueprint.</p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <i class="fa-solid fa-cubes"></i>
+            <h4>Business Canvas</h4>
+            <p>9-box strategy visualizer</p>
+          </div>
+          <div class="feature-card">
+            <i class="fa-solid fa-timeline"></i>
+            <h4>Go-To-Market</h4>
+            <p>Structured launch phases</p>
+          </div>
+          <div class="feature-card">
+            <i class="fa-solid fa-chart-pie"></i>
+            <h4>Financial Plan</h4>
+            <p>Direct budget allocation</p>
+          </div>
+          <div class="feature-card">
+            <i class="fa-solid fa-handshake"></i>
+            <h4>Connections</h4>
+            <p>Matches for schemes & VCs</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOADING STATE -->
+      <div class="loading-state glass" id="loadingState">
+        <div class="spinner-container">
+          <div class="double-spinner"></div>
+          <i class="fa-solid fa-brain brain-pulse"></i>
+        </div>
+        <h2>Assembling Blueprint...</h2>
+        <p id="loadingPhase">Querying local RAG database...</p>
+        <div class="progress-bar-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+
+      <!-- RESULTS / BLUEPRINT DASHBOARD -->
+      <div class="blueprint-container" id="blueprintResult">
+        
+        <!-- DASHBOARD HEADER -->
+        <div class="blueprint-header glass">
+          <div class="blueprint-title-info">
+            <span class="badge" id="blueprintVerticalBadge">E-Commerce</span>
+            <h3 id="blueprintIdeaTitle">D2C Eco-Friendly Packaging</h3>
+            <p>RAG-Augmented Business Blueprint • Generated with <span id="blueprintModeTag">IBM Granite</span></p>
+          </div>
+          <div class="blueprint-actions">
+            <button class="btn btn-secondary btn-sm" id="exportMdBtn">
+              <i class="fa-solid fa-file-export"></i> Export MD
+            </button>
+            <button class="btn btn-secondary btn-sm" id="printBtn">
+              <i class="fa-solid fa-print"></i> Print PDF
+            </button>
+          </div>
+        </div>
+
+        <!-- TABS NAVIGATION -->
+        <nav class="tabs-nav glass">
+          <button class="tab-btn active" data-tab="tab-canvas">
+            <i class="fa-solid fa-cubes"></i> Business Canvas
+          </button>
+          <button class="tab-btn" data-tab="tab-gtm">
+            <i class="fa-solid fa-timeline"></i> GTM Strategy
+          </button>
+          <button class="tab-btn" data-tab="tab-budget">
+            <i class="fa-solid fa-chart-pie"></i> Budget Planner
+          </button>
+          <button class="tab-btn" data-tab="tab-connections">
+            <i class="fa-solid fa-handshake"></i> Matching Resources
+          </button>
+          <button class="tab-btn" data-tab="tab-rag">
+            <i class="fa-solid fa-magnifying-glass-chart"></i> RAG Inspector
+          </button>
+        </nav>
+
+        <!-- TAB CONTENT: BUSINESS MODEL CANVAS -->
+        <div class="tab-content active" id="tab-canvas">
+          <div class="bmc-grid">
+            
+            <!-- KEY PARTNERS -->
+            <div class="bmc-cell bmc-partners">
+              <div class="cell-header">
+                <i class="fa-solid fa-handshake icon-cyan"></i>
+                <h4>Key Partners</h4>
+              </div>
+              <ul class="cell-list" id="bmc-partners-list"></ul>
+            </div>
+
+            <!-- KEY ACTIVITIES -->
+            <div class="bmc-cell bmc-activities">
+              <div class="cell-header">
+                <i class="fa-solid fa-gears icon-purple"></i>
+                <h4>Key Activities</h4>
+              </div>
+              <ul class="cell-list" id="bmc-activities-list"></ul>
+            </div>
+
+            <!-- KEY RESOURCES -->
+            <div class="bmc-cell bmc-resources">
+              <div class="cell-header">
+                <i class="fa-solid fa-gem icon-orange"></i>
+                <h4>Key Resources</h4>
+              </div>
+              <ul class="cell-list" id="bmc-resources-list"></ul>
+            </div>
+
+            <!-- VALUE PROPOSITIONS -->
+            <div class="bmc-cell bmc-propositions">
+              <div class="cell-header">
+                <i class="fa-solid fa-star icon-yellow"></i>
+                <h4>Value Propositions</h4>
+              </div>
+              <ul class="cell-list" id="bmc-propositions-list"></ul>
+            </div>
+
+            <!-- CUSTOMER RELATIONSHIPS -->
+            <div class="bmc-cell bmc-relationships">
+              <div class="cell-header">
+                <i class="fa-solid fa-heart icon-red"></i>
+                <h4>Customer Relationships</h4>
+              </div>
+              <ul class="cell-list" id="bmc-relationships-list"></ul>
+            </div>
+
+            <!-- CHANNELS -->
+            <div class="bmc-cell bmc-channels">
+              <div class="cell-header">
+                <i class="fa-solid fa-truck icon-blue"></i>
+                <h4>Channels</h4>
+              </div>
+              <ul class="cell-list" id="bmc-channels-list"></ul>
+            </div>
+
+            <!-- CUSTOMER SEGMENTS -->
+            <div class="bmc-cell bmc-segments">
+              <div class="cell-header">
+                <i class="fa-solid fa-users icon-green"></i>
+                <h4>Customer Segments</h4>
+              </div>
+              <ul class="cell-list" id="bmc-segments-list"></ul>
+            </div>
+
+            <!-- COST STRUCTURE -->
+            <div class="bmc-cell bmc-costs">
+              <div class="cell-header">
+                <i class="fa-solid fa-tags icon-purple"></i>
+                <h4>Cost Structure</h4>
+              </div>
+              <ul class="cell-list" id="bmc-costs-list"></ul>
+            </div>
+
+            <!-- REVENUE STREAMS -->
+            <div class="bmc-cell bmc-revenues">
+              <div class="cell-header">
+                <i class="fa-solid fa-wallet icon-green"></i>
+                <h4>Revenue Streams</h4>
+              </div>
+              <ul class="cell-list" id="bmc-revenues-list"></ul>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- TAB CONTENT: GTM STRATEGY -->
+        <div class="tab-content" id="tab-gtm">
+          <div class="gtm-timeline" id="gtmTimeline">
+            <!-- Dynamic elements loaded here -->
+          </div>
+        </div>
+
+        <!-- TAB CONTENT: BUDGET PLANNER -->
+        <div class="tab-content" id="tab-budget">
+          <div class="budget-dashboard glass">
+            <div class="budget-chart-panel">
+              <h3>Budget Allocation Breakdown</h3>
+              <div class="budget-chart-bars" id="budgetBars">
+                <!-- Progress bars are dynamically injected -->
+              </div>
+            </div>
+            <div class="budget-table-panel">
+              <table class="budget-table">
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th class="text-right">Allocation</th>
+                    <th>Implementation Details</th>
+                  </tr>
+                </thead>
+                <tbody id="budgetTableBody">
+                  <!-- Rows injected dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB CONTENT: MATCHING RESOURCES -->
+        <div class="tab-content" id="tab-connections">
+          <div class="connections-grid">
+            
+            <div class="connection-section glass">
+              <div class="section-header border-cyan">
+                <i class="fa-solid fa-landmark icon-cyan"></i>
+                <h3>Eligible Government Schemes</h3>
+              </div>
+              <div class="cards-list" id="schemesList">
+                <!-- Dynamic cards -->
+              </div>
+            </div>
+
+            <div class="connection-section glass">
+              <div class="section-header border-purple">
+                <i class="fa-solid fa-handshake-angle icon-purple"></i>
+                <h3>Recommended Investor Networks</h3>
+              </div>
+              <div class="cards-list" id="investorsList">
+                <!-- Dynamic cards -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- TAB CONTENT: RAG INSPECTOR -->
+        <div class="tab-content" id="tab-rag">
+          <div class="rag-inspector-panel glass">
+            <div class="rag-summary">
+              <i class="fa-solid fa-magnifying-glass-nodes"></i>
+              <div>
+                <h3>RAG Retrieval Metrics</h3>
+                <p>The system queried local database schemas and returned the following matched documents and text chunks based on TF-IDF semantic overlap.</p>
+              </div>
+            </div>
+            <div class="rag-sources-list" id="ragSourcesContainer">
+              <!-- Injected chunks -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- CONFIGURATION MODAL (IBM WATSONX SETTINGS) -->
+  <div class="modal-overlay" id="configModal">
+    <div class="modal glass animate-scale">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-gears text-purple"></i> IBM Watsonx.ai Configuration</h3>
+        <button class="close-btn" id="closeConfigModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="settings-desc">Provide your IBM Watsonx.ai API keys to route prompts to actual <strong>IBM Granite</strong> LLM. Leaving it blank triggers local RAG Demo Mode.</p>
+        <form id="configForm">
+          <div class="form-group">
+            <label for="apiKeyInput">IBM Cloud API Key</label>
+            <input type="password" id="apiKeyInput" placeholder="e.g. WX_..." autocomplete="off">
+          </div>
+          <div class="form-group">
+            <label for="projectIdInput">Watsonx Project ID</label>
+            <input type="text" id="projectIdInput" placeholder="e.g. 8b4c95f0-..." autocomplete="off">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regionInput">Watsonx Endpoint Region</label>
+              <select id="regionInput">
+                <option value="us-south">us-south (Dallas)</option>
+                <option value="us-east">us-east (Washington DC)</option>
+                <option value="eu-de">eu-de (Frankfurt)</option>
+                <option value="jp-tok">jp-tok (Tokyo)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-secondary" id="clearConfigBtn">Clear Credentials</button>
+            <button type="submit" class="btn btn-primary">Save Settings</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- KNOWLEDGE BASE MANAGER MODAL -->
+  <div class="modal-overlay" id="kbModal">
+    <div class="modal glass modal-lg animate-scale">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-database text-blue"></i> RAG Knowledge Base Manager</h3>
+        <button class="close-btn" id="closeKbModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="kb-layout">
+          
+          <!-- LEFT SIDE: FILES LIST -->
+          <div class="kb-files-list">
+            <h4>Indexed Policy Files</h4>
+            <div class="files-container" id="kbFilesContainer">
+              <!-- Injected active text files -->
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: ADD NEW DOCUMENT -->
+          <div class="kb-add-file glass">
+            <h4>Upload Custom Document</h4>
+            <p class="settings-desc">Add startup policy guides or market research to the RAG store in real time.</p>
+            <form id="kbUploadForm">
+              <div class="form-group">
+                <label for="kbFilename">Document Title (Ends with .txt)</label>
+                <input type="text" id="kbFilename" placeholder="e.g., logistics_tech_trends.txt" required>
+              </div>
+              <div class="form-group">
+                <label for="kbContent">Document Text Content</label>
+                <textarea id="kbContent" rows="8" placeholder="Paste structural rules, legal standards, and market data guidelines..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-plus"></i> Upload and Index
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Powered by IBM Granite and RAG Semantic Search. Antigravity Developer Stack © 2026.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
